@@ -2,7 +2,7 @@
 # A closed-form actuarial premium for a capped degree-day put option
 
 Code accompanying the note *A closed-form actuarial premium for a capped degree-day put option* by Otto Benedek (Columbia University, 2026).
-arXiv: <link once posted>
+Zenodo: https://zenodo.org/records/25243719
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](<link to the notebook in Colab>)
 
@@ -55,10 +55,12 @@ Menne, M. J., Durre, I., Vose, R. S., Gleason, B. E., & Houston, T. G. (2012). A
 
 ```
 @misc{benedek2026capped,
-  author = {Benedek, Otto},
-  title  = {A closed-form actuarial premium for a capped degree-day put option},
-  year   = {2026},
-  note   = {arXiv:<id>}
+  author    = {Benedek, Otto},
+  title     = {A closed-form actuarial premium for a capped degree-day put option},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25243719},
+  url       = {https://doi.org/10.5281/zenodo.25243719}
 }
 ```
 
