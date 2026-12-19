@@ -3,8 +3,9 @@
 
 Code accompanying the note *A closed-form actuarial premium for a capped degree-day put option* by Otto Benedek (Columbia University, 2026).
 Zenodo: https://zenodo.org/records/25243719
+World-readable presentation file, presented to APMA4903 peers at Columbia University on November 16, 2026: https://drive.google.com/file/d/11cxAUfcMizynyUPcgS7TthLR4FmcyqcL/view?usp=drive_link
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](<link to the notebook in Colab>)
+Open In Colab: https://colab.research.google.com/drive/1K4r8PdSd-6q86_CC1i6nwJQajccZVeHl
 
 ## What this is
 
