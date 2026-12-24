@@ -32,7 +32,7 @@ New York (LaGuardia) May–September CDD put spread: long the 1250 put, short th
 1. Click **Open in Colab** above.
 2. **Runtime → Run all.**
 
-The notebook downloads the station data itself, so nothing needs to be installed or uploaded. A full run takes about <X> minutes.
+The notebook downloads the station data itself, so nothing needs to be installed or uploaded.
 
 To run locally instead: Python 3.10+, then `pip install numpy pandas scipy matplotlib requests`, then open the notebook in Jupyter.
 
